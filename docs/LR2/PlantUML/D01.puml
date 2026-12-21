@@ -1,0 +1,14 @@
+@startuml
+left to right direction
+skinparam shadowing false
+skinparam packageStyle rectangle
+actor "Менеджер курса" as A0
+rectangle "Модуль лабораторных работ Moodle" {
+usecase "UC-01\nЗачислить пользователя" as U1
+usecase "UC-02\nИзменить роль" as U2
+usecase "UC-03\nИзменить доступ к курсу" as U3
+}
+A0 --> U1
+A0 --> U2
+A0 --> U3
+@enduml
