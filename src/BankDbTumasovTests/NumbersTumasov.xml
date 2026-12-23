@@ -1,0 +1,10 @@
+﻿<TestsTumasov>
+  <RowTumasov><FirstTumasov>2</FirstTumasov><SecondTumasov>3</SecondTumasov><ExpectedTumasov>5</ExpectedTumasov></RowTumasov>
+  <RowTumasov><FirstTumasov>5</FirstTumasov><SecondTumasov>-2</SecondTumasov><ExpectedTumasov>3</ExpectedTumasov></RowTumasov>
+  <RowTumasov><FirstTumasov>-4</FirstTumasov><SecondTumasov>3</SecondTumasov><ExpectedTumasov>-1</ExpectedTumasov></RowTumasov>
+  <RowTumasov><FirstTumasov>-4</FirstTumasov><SecondTumasov>-3</SecondTumasov><ExpectedTumasov>-7</ExpectedTumasov></RowTumasov>
+  <RowTumasov><FirstTumasov>8</FirstTumasov><SecondTumasov>0</SecondTumasov><ExpectedTumasov>8</ExpectedTumasov></RowTumasov>
+  <RowTumasov><FirstTumasov>0</FirstTumasov><SecondTumasov>0</SecondTumasov><ExpectedTumasov>0</ExpectedTumasov></RowTumasov>
+  <RowTumasov><FirstTumasov>0</FirstTumasov><SecondTumasov>-1</SecondTumasov><ExpectedTumasov>-1</ExpectedTumasov></RowTumasov>
+  <RowTumasov><FirstTumasov>12</FirstTumasov><SecondTumasov>-12</SecondTumasov><ExpectedTumasov>0</ExpectedTumasov></RowTumasov>
+</TestsTumasov>

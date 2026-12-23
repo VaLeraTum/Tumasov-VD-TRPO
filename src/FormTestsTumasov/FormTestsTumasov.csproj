@@ -1,0 +1,18 @@
+﻿<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{2123A5A8-4C79-5B41-9282-B7B415E74315}</ProjectGuid><OutputType>Exe</OutputType>
+    <RootNamespace>FormTestsTumasov</RootNamespace><AssemblyName>FormTestsTumasov</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+    <DebugType>full</DebugType><DebugSymbols>true</DebugSymbols>
+    <IsTestProject>false</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System"/><Reference Include="System.Core"/><Reference Include="System.Data"/><Reference Include="System.Xml"/>
+    
+    <Compile Include="FormTestsTumasov.cs"/>
+  <ProjectReference Include="..\CalculatorTumasov\CalculatorTumasov.csproj"><Project>{1AF36681-9C73-52DE-8516-CFDEC5FA149C}</Project><Name>CalculatorTumasov</Name></ProjectReference><Reference Include="System.Drawing"/><Reference Include="System.Windows.Forms"/><Reference Include="Microsoft.VisualStudio.QualityTools.UnitTestFramework"><HintPath>$(VSInstallDir)Common7\IDE\PublicAssemblies\Microsoft.VisualStudio.QualityTools.UnitTestFramework.dll</HintPath></Reference><Content Include="UiDataTumasov.csv"><CopyToOutputDirectory>Always</CopyToOutputDirectory></Content></ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets"/>
+</Project>

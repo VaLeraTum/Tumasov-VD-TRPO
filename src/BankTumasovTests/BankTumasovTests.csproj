@@ -1,0 +1,19 @@
+﻿<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{393B21AA-87BC-5C50-B0D3-C0920C0C5578}</ProjectGuid><OutputType>Library</OutputType>
+    <RootNamespace>BankTumasovTests</RootNamespace><AssemblyName>BankTumasovTests</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+    <DebugType>full</DebugType><DebugSymbols>true</DebugSymbols>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System"/><Reference Include="System.Core"/><Reference Include="System.Data"/><Reference Include="System.Xml"/>
+    <Reference Include="Microsoft.VisualStudio.QualityTools.UnitTestFramework"><HintPath>$(VSInstallDir)Common7\IDE\PublicAssemblies\Microsoft.VisualStudio.QualityTools.UnitTestFramework.dll</HintPath><Private>True</Private></Reference>
+    <ProjectReference Include="..\BankTumasov\BankTumasov.csproj"><Project>{65153E91-32A3-59B3-9914-B7F9061103DC}</Project><Name>BankTumasov</Name></ProjectReference>
+    <Compile Include="BankAccountTestsTumasov.cs"/>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets"/>
+</Project>
