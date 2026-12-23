@@ -1,0 +1,19 @@
+﻿<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{E04525DE-92F4-5A94-998D-DB6B4AE20249}</ProjectGuid><OutputType>Library</OutputType>
+    <RootNamespace>BankDbTumasovTests</RootNamespace><AssemblyName>BankDbTumasovTests</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+    <DebugType>full</DebugType><DebugSymbols>true</DebugSymbols>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System"/><Reference Include="System.Core"/><Reference Include="System.Data"/><Reference Include="System.Xml"/>
+    <Reference Include="Microsoft.VisualStudio.QualityTools.UnitTestFramework"><HintPath>$(VSInstallDir)Common7\IDE\PublicAssemblies\Microsoft.VisualStudio.QualityTools.UnitTestFramework.dll</HintPath><Private>True</Private></Reference>
+    <ProjectReference Include="..\BankDbTumasov\BankDbTumasov.csproj"><Project>{BBA70E0C-9358-5021-9C19-3B290BF58B2B}</Project><Name>BankDbTumasov</Name></ProjectReference><Content Include="NumbersTumasov.xml"><CopyToOutputDirectory>Always</CopyToOutputDirectory></Content>
+    <Compile Include="MathsTestsTumasov.cs"/>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets"/>
+</Project>

@@ -1,0 +1,13 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UiExplorerTumasov", "UiExplorerTumasov.csproj", "{116A2F2C-57BB-483E-AD89-C55235A36706}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{116A2F2C-57BB-483E-AD89-C55235A36706}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{116A2F2C-57BB-483E-AD89-C55235A36706}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+EndGlobal

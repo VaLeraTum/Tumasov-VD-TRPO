@@ -1,0 +1,25 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankTumasov", "BankTumasov\BankTumasov.csproj", "{65153E91-32A3-59B3-9914-B7F9061103DC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankTumasovTests", "BankTumasovTests\BankTumasovTests.csproj", "{393B21AA-87BC-5C50-B0D3-C0920C0C5578}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankDbTumasov", "BankDbTumasov\BankDbTumasov.csproj", "{BBA70E0C-9358-5021-9C19-3B290BF58B2B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankDbTumasovTests", "BankDbTumasovTests\BankDbTumasovTests.csproj", "{E04525DE-92F4-5A94-998D-DB6B4AE20249}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{65153E91-32A3-59B3-9914-B7F9061103DC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{65153E91-32A3-59B3-9914-B7F9061103DC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{393B21AA-87BC-5C50-B0D3-C0920C0C5578}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{393B21AA-87BC-5C50-B0D3-C0920C0C5578}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BBA70E0C-9358-5021-9C19-3B290BF58B2B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BBA70E0C-9358-5021-9C19-3B290BF58B2B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E04525DE-92F4-5A94-998D-DB6B4AE20249}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E04525DE-92F4-5A94-998D-DB6B4AE20249}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,10 @@
+﻿<TestsTumasov>
+  <RowTumasov><FirstTumasov>14</FirstTumasov><SecondTumasov>6</SecondTumasov><ExpectedTumasov>20</ExpectedTumasov></RowTumasov>
+  <RowTumasov><FirstTumasov>5</FirstTumasov><SecondTumasov>-2</SecondTumasov><ExpectedTumasov>3</ExpectedTumasov></RowTumasov>
+  <RowTumasov><FirstTumasov>-4</FirstTumasov><SecondTumasov>-3</SecondTumasov><ExpectedTumasov>-7</ExpectedTumasov></RowTumasov>
+  <RowTumasov><FirstTumasov>0</FirstTumasov><SecondTumasov>0</SecondTumasov><ExpectedTumasov>0</ExpectedTumasov></RowTumasov>
+  <RowTumasov><FirstTumasov>abc</FirstTumasov><SecondTumasov>2</SecondTumasov><ExpectedTumasov>Ошибка ввода</ExpectedTumasov></RowTumasov>
+  <RowTumasov><FirstTumasov>1</FirstTumasov><SecondTumasov>xyz</SecondTumasov><ExpectedTumasov>Ошибка ввода</ExpectedTumasov></RowTumasov>
+  <RowTumasov><FirstTumasov>2147483647</FirstTumasov><SecondTumasov>1</SecondTumasov><ExpectedTumasov>Переполнение</ExpectedTumasov></RowTumasov>
+  <RowTumasov><FirstTumasov>-2147483648</FirstTumasov><SecondTumasov>-1</SecondTumasov><ExpectedTumasov>Переполнение</ExpectedTumasov></RowTumasov>
+</TestsTumasov>

@@ -1,0 +1,24 @@
+﻿<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{116A2F2C-57BB-483E-AD89-C55235A36706}</ProjectGuid><OutputType>Library</OutputType>
+    <RootNamespace>UiExplorerTumasov</RootNamespace><AssemblyName>UiExplorerTumasov</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+    <DefineConstants>EXPLORER</DefineConstants><DebugType>full</DebugType><DebugSymbols>true</DebugSymbols>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System"/><Reference Include="System.Core"/><Reference Include="System.Data"/><Reference Include="System.Xml"/>
+    <Reference Include="Microsoft.VisualStudio.QualityTools.UnitTestFramework"><HintPath>$(VSInstallDir)Common7\IDE\PublicAssemblies\Microsoft.VisualStudio.QualityTools.UnitTestFramework.dll</HintPath><Private>True</Private></Reference>
+    <Content Include="FormTestsTumasov\UiDataTumasov.xml">
+      <Link>UiDataTumasov.xml</Link>
+      <TargetPath>UiDataTumasov.xml</TargetPath>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Compile Include="UiRowsTumasov.cs"/>
+    <None Include="WpfAppTumasov.cs"/><None Include="WpfMapTumasov.cs"/>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets"/>
+</Project>
