@@ -1,0 +1,14 @@
+@startuml
+skinparam monochrome true
+left to right direction
+skinparam shadowing false
+skinparam packageStyle rectangle
+actor "Преподаватель" as A1
+rectangle "Модуль лабораторных работ Moodle" {
+usecase "UC-09\nПроверить отчёт\n--\nextension points\nEP1. После оценки" as U9
+usecase "UC-10\nОткрыть новую попытку" as U10
+}
+A1 --> U9
+A1 --> U10
+U10 ..> U9 : <<extend>>\nEP1. После оценки
+@enduml

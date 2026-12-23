@@ -1,0 +1,18 @@
+@startuml
+skinparam monochrome true
+left to right direction
+skinparam shadowing false
+skinparam packageStyle rectangle
+actor "Студент" as A2
+rectangle "Модуль лабораторных работ Moodle" {
+usecase "UC-06\nСохранить черновик" as U6
+usecase "UC-07\nСдать отчёт" as U7
+usecase "UC-08\nПросмотреть результат" as U8
+usecase "UC-11\nПроверить файл" as U11
+}
+A2 --> U6
+A2 --> U7
+A2 --> U8
+U6 ..> U11 : <<include>>
+U7 ..> U11 : <<include>>
+@enduml
